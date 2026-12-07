@@ -14,3 +14,17 @@
 2. 製作履歷
 - [x] 建立帳號
 - [ ] 完成履歷
+
+
+| 技能 | 程度 |
+| --- | --- |
+| Excel | 熟悉 |
+| Python | 入門 |
+```python
+
+print("Hello!")
+```
+
+
+[淡江大學](https://www.tku.edu.tw)  
+[我的作品](projects/demo.md
